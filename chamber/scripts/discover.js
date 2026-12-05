@@ -9,8 +9,8 @@ limaPlaces.forEach((place, index) => {
 
   img.src = place.image;
   img.alt = place.name;
-  img.width = 600;
-  img.height = 450;
+  img.width = 300;
+  img.height = 200;
 
   let imgPriority = "";
   if (index === 0) {
@@ -28,6 +28,7 @@ limaPlaces.forEach((place, index) => {
     <button type="button" class="btn">Learn More</button>
   `;
 
+  card.classList.add(`place${index + 1}`);
   card.prepend(figure);
   container.appendChild(card);
 });

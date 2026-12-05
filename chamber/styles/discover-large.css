@@ -44,6 +44,36 @@
         padding: 1rem;
     }
 
+      main {
+        padding: 2rem;
+    }
+
+    .places-container {
+        grid-template-columns: repeat(3, 1fr);
+        grid-template-areas:
+            "place1 place2 place3"
+            "place4 place5 place6"
+            "place7 place8 place8";
+        gap: 2rem;
+    }
+
+    .places-container article {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .places-container figure {
+        margin-bottom: 1rem;
+    }
+
+    .places-container img {
+        height: 220px;
+    }
+
+    .places-container .btn {
+        margin-top: auto;
+    }
+
  
 
     /* FOOTER */

@@ -4,6 +4,31 @@ const container = document.querySelector("#places-container");
 
 const cards = [];
 
+const visitMessage = document.querySelector("#visit-message");
+
+const lastVisit = localStorage.getItem("lastVisit");
+const currentVisit = Date.now();
+
+if (lastVisit === null) {
+  visitMessage.textContent =
+    "Welcome! There's something new to discover around Lima.🗺";
+} else {
+  const daysSinceLastVisit = Math.floor(
+    (currentVisit - Number(lastVisit)) / (1000 * 60 * 60 * 24)
+  );
+
+  if (daysSinceLastVisit === 0) {
+    visitMessage.textContent = "Back so soon? The neighborhood is happy to see you!🎊";
+  } else if (daysSinceLastVisit === 1) {
+    visitMessage.textContent = "You last visited 1 day ago. Welcome back!🌒";
+  } else {
+    visitMessage.textContent =
+      `You last visited ${daysSinceLastVisit} days ago. Welcome back!`;
+  }
+}
+
+localStorage.setItem("lastVisit", currentVisit);
+
 limaPlaces.forEach((place, index) => {
   const card = document.createElement("article");
   const figure = document.createElement("figure");
@@ -14,11 +39,11 @@ limaPlaces.forEach((place, index) => {
   img.width = 300;
   img.height = 200;
 
-if (index === 0) {
+  if (index === 0) {
     img.fetchPriority = "high";
-} else if (index >= 4) {
+  } else if (index >= 4) {
     img.loading = "lazy";
-}
+  }
   figure.appendChild(img);
 
   card.innerHTML = `

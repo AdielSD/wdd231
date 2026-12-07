@@ -42,6 +42,7 @@ main {
     width: 100%;
     max-width: 1600px;
     margin: 0 auto;
+    padding: 1rem;
 }
 
 body {
@@ -111,9 +112,7 @@ header {
     column-gap: 8px;
 }
 
-.navigation {
-    grid-column: 1 / -1;
-}
+
 
 header img {
     display: block;
@@ -174,6 +173,7 @@ li.current {
 
 .navigation {
     display: none;
+    grid-column: 1 / -1;
 }
 
 .navigation.show {
@@ -205,10 +205,6 @@ h1 {
 }
 
 
-main {
-    padding: 1rem;
-}
-
 .places-container {
     display: grid;
     grid-template-areas:
@@ -221,6 +217,7 @@ main {
         "place7"
         "place8";
     gap: 1.5rem;
+    padding-top: 1.5rem;
 }
 
 .place1 {
@@ -485,4 +482,23 @@ footer {
 
 .skeleton-card:nth-child(8) {
     grid-area: place8;
+}
+
+#visit-message {
+    padding: 1.5rem 2rem;
+    margin: 1.5rem auto 2rem;
+    max-width: 900px;
+
+    background-color: var(--color-surface);
+    color: var(--color-primary);
+
+    border-left: 5px solid var(--color-tertiary);
+    border-radius: 8px;
+
+    text-align: center;
+    line-height: 1.6;
+    font-size: 1.05rem;
+    font-weight: 500;
+
+
 }

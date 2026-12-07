@@ -1,5 +1,5 @@
 
-@media screen and (min-width: 768px) {
+@media screen and (min-width: 1025px) {
 
     /* HEADER */
     header {
@@ -53,7 +53,7 @@
         grid-template-areas:
             "place1 place2 place3"
             "place4 place5 place6"
-            "place7 place8 place";
+            "place7 place8 .";
         gap: 2rem;
     }
 

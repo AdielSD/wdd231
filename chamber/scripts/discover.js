@@ -2,6 +2,8 @@ import { limaPlaces } from "../data/discover-data.mjs";
 
 const container = document.querySelector("#places-container");
 
+const cards = [];
+
 limaPlaces.forEach((place, index) => {
   const card = document.createElement("article");
   const figure = document.createElement("figure");
@@ -12,13 +14,11 @@ limaPlaces.forEach((place, index) => {
   img.width = 300;
   img.height = 200;
 
-  let imgPriority = "";
-  if (index === 0) {
-    imgPriority = 'fetchpriority="high"';
-  } else if (index >= 4) {
-    imgPriority = 'loading="lazy"';
-  }
-
+if (index === 0) {
+    img.fetchPriority = "high";
+} else if (index >= 4) {
+    img.loading = "lazy";
+}
   figure.appendChild(img);
 
   card.innerHTML = `
@@ -30,5 +30,8 @@ limaPlaces.forEach((place, index) => {
 
   card.classList.add(`place${index + 1}`);
   card.prepend(figure);
-  container.appendChild(card);
+  cards.push(card);
 });
+
+container.replaceChildren(...cards);
+container.setAttribute("aria-busy", "false");

@@ -389,3 +389,100 @@ footer {
 .cmt {
     display: none;
 }
+
+/* SKELEETONN :P*/
+
+.skeleton-card {
+    padding: 1rem;
+    border: 1px solid var(--color-border);
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.skeleton-image,
+.skeleton-title,
+.skeleton-address,
+.skeleton-description,
+.skeleton-button {
+    background: linear-gradient( 
+        90deg,
+        #e8dfd2 25%,
+        #f5eee4 50%,
+        #e8dfd2 75%
+
+    );
+    background-size: 200% 100%;
+    animation: shimmer 1.5s infinite;
+    border-radius: 6px;
+}
+
+.skeleton-image {
+    width: 100%;
+    aspect-ratio: 3 / 2 ;
+}
+
+.skeleton-title {
+    width: 75%;
+    height: 24px;
+
+}
+
+.skeleton-address {
+    width: 55%;
+    height: 14px;
+}
+
+.skeleton-description {
+    width: 100%;
+    height: 60px;
+}
+
+.skeleton-button {
+    width: 100%;
+    height: 48px;
+    margin-top: auto;
+}
+
+@keyframes shimmer {
+    from {
+        background-position: 200% 0;
+    }
+
+    to {
+        background-position: -200% 0;
+    }
+}
+
+.skeleton-card:nth-child(1) {
+    grid-area: place1;
+}
+
+.skeleton-card:nth-child(2) {
+    grid-area: place2;
+}
+
+.skeleton-card:nth-child(3) {
+    grid-area: place3;
+}
+
+.skeleton-card:nth-child(4) {
+    grid-area: place4;
+}
+
+.skeleton-card:nth-child(5) {
+    grid-area: place5;
+}
+
+.skeleton-card:nth-child(6) {
+    grid-area: place6;
+}
+
+.skeleton-card:nth-child(7) {
+    grid-area: place7;
+}
+
+.skeleton-card:nth-child(8) {
+    grid-area: place8;
+}

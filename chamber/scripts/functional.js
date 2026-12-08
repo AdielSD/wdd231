@@ -65,6 +65,11 @@ async function getData() {
     } catch (error) {
         console.error("Error loading businesses:", error);
 
+        const message = document.createElement("p");
+        message.className = "cards-error";
+        message.textContent = "We couldn't load the rest of the directory. Please try again later.";
+        cardsContainer.appendChild(message);
+
     } finally {
         cardsContainer.classList.remove("loading");
     }

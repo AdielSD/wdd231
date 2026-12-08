@@ -34,16 +34,17 @@ limaPlaces.forEach((place, index) => {
   const figure = document.createElement("figure");
   const img = document.createElement("img");
 
-  img.src = place.image;
-  img.alt = place.name;
-  img.width = 300;
-  img.height = 200;
-
   if (index === 0) {
     img.fetchPriority = "high";
   } else if (index >= 4) {
     img.loading = "lazy";
   }
+
+  img.alt = place.name;
+  img.width = 300;
+  img.height = 200;
+  img.src = place.image;
+
   figure.appendChild(img);
 
   card.innerHTML = `

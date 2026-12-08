@@ -117,7 +117,6 @@ header {
   
    display: grid;
     grid-template-columns: 1fr 44px;
-    grid-column: span;
     padding: 5px 10px;
     align-items: center;
     border-bottom: solid 1px #ddd;
@@ -189,9 +188,6 @@ font-size: 2rem;
 .navigation.show {
     display: block;
 }
-.navigation li.current {
-    background-color: var(--bg-primary);
-}
 .navigation a:hover {
     background-color: var(--color-focus);
     color: var(--text-primary);
@@ -222,7 +218,7 @@ h1 {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
     gap: 1.5rem;
-    padding-block: 2rem;
+    padding: 0 1.5rem 2rem;
 }
 
 .business-card {
@@ -255,10 +251,14 @@ h1 {
 }
 
 .business-card p {
-    margin: 0.35rem 1.25rem;
+    margin: 0.35rem 1rem 0.35rem 1.25rem;
     color: var(--text-secondary);
-    font-size: 0.9rem;
+    font-size: 0.85rem;
     overflow-wrap: anywhere;
+}
+
+.business-card p:last-of-type {
+    margin-bottom: 1.25rem;
 }
 
 .business-card p:nth-of-type(1) {
@@ -305,6 +305,7 @@ footer {
 
 .social {
     display: flex;
+    flex-shrink: 0;
     justify-content: center;
     column-gap: 8px;
 
@@ -327,16 +328,20 @@ footer {
     
 }
 
-.social img:hover {
+.social a:hover {
     background-color: var(--color-focus);
     border-radius: 5px;
-    
 }
 
 
 .copyright {
     align-self: center;
     padding: 1.5rem;
+}
+
+.cards-error {
+    grid-column: 1 / -1;
+    text-align: center;
 }
 
 /* Temporary loading placeholders */

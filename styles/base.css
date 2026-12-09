@@ -256,7 +256,7 @@ h1 {
 
 /* Course container */
 
-.course-container {
+#course-container {
     display: grid;
     grid-template-columns: 1fr;
     gap: 1rem;
@@ -309,6 +309,14 @@ dialog .head {
     font-weight: bolder;
 }
 
+#closeButton {
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+#closeButton:hover {
+    background-color: var(--color-secondary-dark);
+}
 
 /*--------------------FOOTER---------------------*/
 footer{
@@ -341,7 +349,7 @@ footer{
 
 .social img:hover {
     padding: .1rem;
-    background-color: var(--info-color);
+    background-color: var(--color-tertiary-dark);
     border-radius: 5px;
     
 }

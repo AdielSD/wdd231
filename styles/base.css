@@ -307,12 +307,11 @@ dialog .head {
     border-radius: 8px;
     background: var(--color-secondary-light);
     font-weight: bolder;
-}
 
-#closeButton {
     cursor: pointer;
     transition: 0.3s ease;
 }
+
 
 #closeButton:hover {
     background-color: var(--color-secondary-dark);

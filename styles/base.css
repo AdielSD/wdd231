@@ -100,7 +100,7 @@ header {
     grid-template-columns: 24px auto 44px;
     padding: 5px 0 5px 10px;
     align-items: end;
-    border-bottom: solid 1px #ddd;
+    border-bottom: solid 1px var(--text-muted);
     column-gap: 8px;
 
 }
@@ -148,7 +148,7 @@ font-size: 2rem;
     padding: .8rem 10px;
     text-decoration: none;
     color: var(--text-secondary);
-    border-bottom: solid 1px #AAA700;
+    border-bottom: solid 1px var(--color-secondary-dark);
     width: 100%;
 }
 .navigation {

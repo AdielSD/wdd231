@@ -4,6 +4,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Sephora Diaz">
+    <meta name="description" content="This is the course home page for the course wdd231">
+
+
     <title>Home - Sephora diaz</title>
 
     <link rel="stylesheet" href="styles/normalize.css">
@@ -13,7 +17,7 @@
     <link rel="icon" href="images/favicon.ico">
 
     <script src="scripts/date.js" defer></script>
-    <script src="scripts/courses.js" defer></script>
+    <script src="scripts/courses.js" type="module"></script>
 </head>
 
 <body>
@@ -23,7 +27,11 @@
         <button id="ham-btn" class="hamburguer" aria-label="Open navigation menu"></button>
     </header>
     <nav id="nav-bar" class="navigation">
-
+        <ul>
+            <li class="current"><a href="index.html">Home</a></li>
+            <li><a href="#">Chamber</a></li>
+            <li><a href="#">Final Project</a></li>
+        </ul>
 
     </nav>
     <main>

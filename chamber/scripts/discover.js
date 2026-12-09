@@ -11,7 +11,7 @@ const currentVisit = Date.now();
 
 if (lastVisit === null) {
   visitMessage.textContent =
-    "Welcome! There's something new to discover around Lima.🗺";
+    "Welcome! There's something new to discover around Lima. ⛵";
 } else {
   const daysSinceLastVisit = Math.floor(
     (currentVisit - Number(lastVisit)) / (1000 * 60 * 60 * 24)

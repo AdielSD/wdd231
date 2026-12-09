@@ -172,16 +172,6 @@ h1 {
 }
 /*--------------------CARDS---------------------*/
 
-.card {
-    transition: 0.3s ease;
-}
-
-.card:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
-    cursor: pointer;
-}
-
 
 
 
@@ -282,6 +272,15 @@ h1 {
     background-color: var(--bg-tertiary);
     color: var(--text-primary);
     font-weight: 600;
+
+    transition: 0.3s ease;
+}
+
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    cursor: pointer;
 }
 
 /* Completed courses */
@@ -296,7 +295,7 @@ h1 {
 dialog .head {
     display: flex;
     flex-direction: row;
-    justify-content: space-evenly;
+    justify-content: space-between;
     align-items: center;
     text-align: center;
 }

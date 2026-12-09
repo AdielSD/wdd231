@@ -5,10 +5,18 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="author" content="Sephora Diaz">
-    <meta name="description" content="This is the course home page for the course wdd231">
+    <meta name="description" content="This course page will let users navigate my progress of wdd231 instruction ">
 
 
-    <title>Home - Sephora diaz</title>
+    <title>Home - Introduction | Sephora Diaz</title>
+
+    <!--Google fonts-->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="styles/normalize.css">
     <link rel="stylesheet" href="styles/base.css">
@@ -17,6 +25,7 @@
     <link rel="icon" href="images/favicon.ico">
 
     <script src="scripts/date.js" defer></script>
+    <script src="scripts/dialog.js" defer></script>
     <script src="scripts/courses.js" type="module"></script>
 </head>
 
@@ -35,50 +44,106 @@
 
     </nav>
     <main>
+
         <h1>Home</h1>
+
+
         <div class="cards">
-            <div class="card1">
-                <h2>About me</h2>
-                <p>Let me introduce myself briefly.
-                    My name is Sephora Diaz. I'm from Lima, Perú, and I'm currently living here while studying software development.
-                    For most of my life, drawing has been one of the main driving forces that has inspired me to keep developing other enjoyable skills involving creation in many ways. This has led me to develop a profound attachment to colors and characters.
-                    exploring the many interests I've enjoyed acquiring so far, I've developed multiple interests that, up until now, have made me fall into the category of an apprentice, funnily enough. I'm a teacher too! An English teacher who is also exploring which other language to learn. Since there are so many possibilities, I must say it has been rather difficult for the author of this website to find another interesting language to learn.
-                    However, I'm enjoying the adventure of not knowing what the next chapter of my unfinished story will be.
-                    I'm also interested in politics, movies, and psychology. I must say that my interest in the last topic grew significantly after I was used and abused as a therapist without certification on many occasions. In any case, I must clarify that my intentions are not to be perceived as snooty or presumptuous, but rather as original (?). I hope I will know whether the grader who takes the time to read my blabbering has enjoyed this extensive text about a stranger.
-                    Happy days and holidays!
-                </p>
-            </div>
-            <div class="card2">
-                <h2>Student photo</h2>
-                <img src="images/profile photo.jpg" alt="student-photo">
-            </div>
-        </div>
 
+            <section>
 
+                <div class="card1">
 
-        <div id="courses" class="courseList">
-            <h2>Web Certificate Courses</h2>
+                    <h2>About me</h2>
 
-            <div class="course-filters">
-                <button id="all">All Courses</button>
-                <button id="wdd">WDD Courses</button>
-                <button id="cse">CSE Courses</button>
-            </div>
+                    <p>Let me introduce myself briefly.
+                        My name is Sephora Diaz. I'm from Lima, Perú, and I'm currently living here while studying
+                        software development.
+                        For most of my life, drawing has been one of the main driving forces that has inspired me to
+                        keep developing other enjoyable skills involving creation in many ways. This has led me to
+                        develop a profound attachment to colors and characters.
+                        exploring the many interests I've enjoyed acquiring so far, I've developed multiple interests
+                        that, up until now, have made me fall into the category of an apprentice, funnily enough. I'm a
+                        teacher too! An English teacher who is also exploring which other language to learn. Since there
+                        are so many possibilities, I must say it has been rather difficult for the author of this
+                        website to find another interesting language to learn.
+                        However, I'm enjoying the adventure of not knowing what the next chapter of my unfinished story
+                        will be.
+                        I'm also interested in politics, movies, and psychology. I must say that my interest in the last
+                        topic grew significantly after I was used and abused as a therapist without certification on
+                        many occasions. In any case, I must clarify that my intentions are not to be perceived as snooty
+                        or presumptuous, but rather as original (?). I hope I will know whether the grader who takes the
+                        time to read my blabbering has enjoyed this extensive text about a stranger.
+                        Happy days and holidays!</p>
 
-            <p id="credit-total" class="totalCredit"></p>
-
-            <div id="course-container" class="courseContainer"></div>
-
-            <dialog id="course-details">
-                <div>
-                    <h2>sample</h2>
-                    <button id="closeButton">X</button>
                 </div>
-                <p id="dialog-description"></p>
-                <p id="dialog-technology"></p>
-            </dialog>
+
+            </section>
+
+            <section>
+
+                <div class="card2">
+
+                    <h2>Student photo</h2>
+
+                    <img src="images/profile-photo.jpg" alt="Portrait of Sephora Diaz">
+
+                </div>
+
+            </section>
+
 
         </div>
+
+
+        <section>
+
+            <div id="courses" class="courseList">
+
+                <h2>Web Certificate Courses</h2>
+
+
+                <div class="course-filters">
+
+                    <button id="all">All Courses</button>
+
+                    <button id="wdd">WDD Courses</button>
+
+                    <button id="cse">CSE Courses</button>
+
+                </div>
+
+
+                <p id="credit-total" class="totalCredit"></p>
+
+
+                <div id="course-container" class="courseContainer"></div>
+
+
+                <dialog id="course-details">
+
+                    <div>
+
+                        <h2>sample</h2>
+
+                        <button id="closeButton">X</button>
+
+                    </div>
+
+                    <p id="dialog-description"></p>
+
+                    <p id="dialog-technology"></p>
+
+                </dialog>
+
+
+            </div>
+
+
+        </section>
+
+
+
 
 
 

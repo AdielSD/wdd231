@@ -172,6 +172,18 @@ h1 {
 }
 /*--------------------CARDS---------------------*/
 
+.card {
+    transition: 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    cursor: pointer;
+}
+
+
+
 
 .cards {
     display: flex;
@@ -278,6 +290,27 @@ h1 {
     background-color: var(--bg-primary);
     border-left-color: var(--color-primary-dark);
 }
+
+/*Dialog box*/
+
+dialog .head {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+    text-align: center;
+}
+
+#closeButton {
+    width: 40px;
+    padding: .5rem;
+    border: none;
+    border-radius: 8px;
+    background: var(--color-secondary-light);
+    font-weight: bolder;
+}
+
+
 /*--------------------FOOTER---------------------*/
 footer{
     background-color: var(--bg-tertiary);

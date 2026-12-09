@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="author" content="Sephora Diaz">
-    <meta name="description" content="This course page will let users navigate my progress of wdd231 instruction ">
+    <meta name="description" content="Explore my progress and completed coursework in WDD 231 Web Frontend Development I ">
 
 
     <title>Home - Introduction | Sephora Diaz</title>
@@ -25,13 +25,13 @@
     <link rel="icon" href="images/favicon.ico">
 
     <script src="scripts/date.js" defer></script>
-    <script src="scripts/dialog.js" defer></script>
+    <script src="scripts/dialog.js" type="module"></script>
     <script src="scripts/courses.js" type="module"></script>
 </head>
 
 <body>
     <header>
-        <img src="images/ladybug-leaf.svg" alt="siteLogo" width="512" height="512">
+        <img src="images/ladybug-leaf.svg" alt="Ladybug and leaf logo" width="512" height="512">
         <span>Sephora's Site</span>
         <button id="ham-btn" class="hamburguer" aria-label="Open navigation menu"></button>
     </header>
@@ -114,7 +114,7 @@
                 </div>
 
 
-                <p id="credit-total" class="totalCredit"></p>
+                
 
 
                 <div id="course-container" class="courseContainer"></div>
@@ -122,13 +122,15 @@
 
                 <dialog id="course-details">
 
-                    <div>
+                    <div class="head">
 
                         <h2>sample</h2>
 
                         <button id="closeButton">X</button>
 
                     </div>
+
+                    <p id="credit-total" class="totalCredit"></p>
 
                     <p id="dialog-description"></p>
 
@@ -167,7 +169,7 @@
             Last modified:
         </p>
 
-        <script src="scripts/dialog.js" type="module"></script>
+        
 
     </footer>
 

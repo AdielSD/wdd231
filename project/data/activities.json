@@ -1,0 +1,108 @@
+
+[
+    {
+        "id": 1,
+        "name": "Paint with watercolors",
+        "category": "creativity",
+        "participants": ["solo", "couple", "group"],
+        "description": "Explore your creativity by painting something with watercolors."
+    },
+    {
+        "id": 2,
+        "name": "Create a scrapbook",
+        "category": "creativity",
+        "participants": ["solo", "couple"],
+        "description": "Collect photos, memories, and little decorations to create a scrapbook."
+    },
+    {
+        "id": 3,
+        "name": "Try a new recipe",
+        "category": "food",
+        "participants": ["solo", "couple", "group"],
+        "description": "Choose a recipe you've never tried and make it from scratch."
+    },
+    {
+        "id": 4,
+        "name": "Have a homemade picnic",
+        "category": "food",
+        "participants": ["couple", "group"],
+        "description": "Prepare simple snacks and enjoy a picnic somewhere pleasant."
+    },
+    {
+        "id": 5,
+        "name": "Explore a new neighborhood",
+        "category": "exploration",
+        "participants": ["solo", "couple", "group"],
+        "description": "Visit a neighborhood you don't know and discover something interesting."
+    },
+    {
+        "id": 6,
+        "name": "Watch the sunset",
+        "category": "exploration",
+        "participants": ["solo", "couple", "group"],
+        "description": "Find a nice spot and take a moment to enjoy the sunset."
+    },
+    {
+        "id": 7,
+        "name": "Learn five words in a new language",
+        "category": "learning",
+        "participants": ["solo", "couple", "group"],
+        "description": "Choose a language and learn five useful new words."
+    },
+    {
+        "id": 8,
+        "name": "Visit a library",
+        "category": "learning",
+        "participants": ["solo", "couple"],
+        "description": "Explore a library and find a book about something you've always wanted to learn."
+    },
+    {
+        "id": 9,
+        "name": "Make a handmade gift",
+        "category": "creativity",
+        "participants": ["solo", "couple"],
+        "description": "Create a small handmade gift for someone special."
+    },
+    {
+        "id": 10,
+        "name": "Have a taste-test challenge",
+        "category": "food",
+        "participants": ["couple", "group"],
+        "description": "Try different snacks and see if you can guess their flavors."
+    },
+    {
+        "id": 11,
+        "name": "Take a photo walk",
+        "category": "exploration",
+        "participants": ["solo", "couple", "group"],
+        "description": "Take photos of interesting details, places, and things around you."
+    },
+    {
+        "id": 12,
+        "name": "Learn a simple magic trick",
+        "category": "learning",
+        "participants": ["solo", "couple", "group"],
+        "description": "Find a beginner-friendly magic trick and practice until you can perform it."
+    },
+    {
+        "id": 13,
+        "name": "Design your dream room",
+        "category": "creativity",
+        "participants": ["solo"],
+        "description": "Sketch or create a mood board for your ideal room."
+    },
+    {
+        "id": 14,
+        "name": "Make your own pizza",
+        "category": "food",
+        "participants": ["couple", "group"],
+        "description": "Prepare a pizza and experiment with your favorite toppings."
+    },
+    {
+        "id": 15,
+        "name": "Visit a museum",
+        "category": "exploration",
+        "participants": ["solo", "couple", "group"],
+        "description": "Discover something new by exploring a museum."
+    }
+]

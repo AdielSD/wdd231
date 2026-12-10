@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Sephora Diaz">
+    <meta name="description" content="Discover new activities, explore your interests, and create meaningful experiences with Sidequest">
+    
+    
+    <title> Home | Sidequest </title>
+
+    <!--Favicon-->
+    <link rel="icon" href="images/Strail.svg">
+
+
+    <!-- Open Graph metadata -->
+     <meta property="og:title" content="Sidequest | Make Ordinary Days Extraordinary">
+     <meta property="og:description" content="Discover activities, explore your interests, and create meaningful experiences.">
+     <meta property="og:type" content="website">
+     <meta property="og:image" content="images/sidequest-social.jpg">
+
+    <!-- Google Fonts -->
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+     <link href="https://fonts.googleapis.com/css2?family=Coiny&family=Oxygen:wght@300;400;700&display=swap" rel="stylesheet">
+
+    <!--CSS files-->
+    <link rel="stylesheet" href="styles/base.css">
+    <link rel="stylesheet" href="styles/large.css">
+
+    <!--Javascript-->
+    <script src="scripts/main.js" defer></script>
+    <script src="scripts/navigation.js" defer></script>
+
+
+</head>
+<body>
+    <header>
+
+        <div class="branding">
+            <img class="logo" src="images/Strail.svg" alt="" width="60" height="60"> 
+            <span>SideQuest</span>
+        </div>
+
+        <button id="ham-btn" class="hamburger" aria-label="Open navigation menu" aria-expanded="false"></button>
+
+        <nav id="navBar" class="navigation">
+            <ul>
+                <li class="current"><a href="index.html" aria-current="page">Home</a></li>
+                <li><a href="explore.html">Explore</a></li>
+                <li><a href="my-quests.html">My Quests</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <main>
+        
+        
+        <section class="hero">
+
+          <div class="hero-image">
+
+            <picture>
+    
+                <!-- Portrait image for smaller screens -->
+    
+                <source
+        
+                media="(max-width: 480px)"
+        
+                srcset="images/hero-mobile.webp">
+
+    
+                <!-- 4:3 image for medium screens -->
+    
+                <source
+        
+                media="(max-width: 900px)"
+        
+                srcset="images/brushes-and-watercolor.webp">
+
+    
+                <!-- Desktop image as the default -->
+    
+                <img
+        
+                src="images/hero-desktop.webp"
+        
+                alt="A set of brushes next to a pile of holographic watercolors on top of painted canvas"
+        
+                width="1200"
+        
+                height="500">
+
+            </picture>
+          </div>
+
+              <div class="hero-content">
+    
+                <h1>Ready for a new experience?</h1>
+    
+                <p>Discover activities, explore your interests, and make ordinary days extraordinary.</p>
+    
+                <a href="explore.html" class="hero-button">Start Exploring</a>
+
+            </div>
+        </section>
+
+     
+        <section class="filters">
+
+            <div>
+
+    
+                <h2>Explore your interests</h2>
+
+    
+                <div class="filter-carousel">
+
+        
+                    <div class="card-filters" id="category-track">
+
+            
+                        <article class="filter-card">
+                
+                            <img src="images/watercolor-and-coffe.webp"
+                    
+                            alt="Watercolor painting supplies"
+                    
+                            width="400" height="300" loading="lazy">
+
+                
+                            <div class="filter-content">
+                    
+                                <h3>Creativity</h3>
+                    
+                                <p>Make something unique and express your imagination.</p>
+                    
+                                <a href="explore.html?category=creativity">Explore</a>
+                
+                            </div>
+            
+                        </article>
+
+            
+                        <article class="filter-card">
+                
+                            <img src="images/ingredients.webp"
+                    
+                            alt="Food prepared at home"
+                    
+                            width="400" height="300" loading="lazy">
+
+                
+                            <div class="filter-content">
+                    
+                                <h3>Food</h3>
+                    
+                                <p>Discover new flavors, recipes, and cooking experiences.</p>
+                    
+                                <a href="explore.html?category=food">Explore</a>
+                
+                            </div>
+            
+                        </article>
+
+            
+                        <article class="filter-card">
+                
+                            <img src="images/friends-exploring.webp"
+                    
+                            alt="A group of friends exploring"
+                    
+                            width="400" height="300" loading="lazy">
+
+                
+                            <div class="filter-content">
+                    
+                                <h3>Exploration</h3>
+                    
+                                <p>Find new places and discover the world around you.</p>
+                    
+                                <a href="explore.html?category=exploration">Explore</a>
+                
+                            </div>
+            
+                        </article>
+
+            
+                        <article class="filter-card">
+                
+                            <img src="images/library.webp"
+                    
+                            alt="A public library with books"
+                    
+                            width="400" height="300" loading="lazy">
+
+                
+                            <div class="filter-content">
+                    
+                                <h3>Learning</h3>
+                    
+                                <p>Develop new skills and discover interesting things.</p>
+                    
+                                <a href="explore.html?category=learning">Explore</a>
+                
+                            </div>
+            
+                        </article>
+
+        
+                    </div>
+
+
+
+                </div>
+            </div>
+            </section>
+
+
+
+        
+            <section class="experience-box">
+
+                <h2>Find your next experience</h2>
+
+                <p>Who are you sharing your next adventure with?</p>
+
+
+                <div class="experience-options">
+
+    
+                    <button class="experience-option" data-participants="solo">
+        
+                        <img src="images/urban-street.webp"
+            
+                        alt="A person enjoying an activity alone"
+            
+                        width="400" height="300" loading="lazy">
+        
+                        <span>Solo</span>
+    
+                    </button>
+
+    
+                    <button class="experience-option" data-participants="couple">
+        
+                        <img src="images/picnic.webp"
+            
+                        alt="Two people enjoying an activity together"
+            
+                        width="400" height="300" loading="lazy">
+        
+                        <span>Couple</span>
+    
+                    </button>
+
+    
+                    <button class="experience-option" data-participants="group">
+        
+                        <img src="images/friends-running.webp"
+            
+                        alt="A group of friends enjoying an activity"
+            
+                        width="400" height="300" loading="lazy">
+        
+                        <span>Group</span>
+    
+                    </button>
+
+
+                </div>
+
+                <h3 id="experience-heading"></h3>
+
+                <div class="experience-results" id="experience-results">
+                    <p>Choose an option to discover your next experience!</p>
+                </div>
+            </section>
+
+
+            <section class="to-do">
+
+                <div class="random-quest">
+    
+                    <h2>Not sure what to do?</h2>
+
+    
+                    <p>Sometimes the best experiences are the unexpected ones. Let Sidequest surprise you!</p>
+
+    
+                    <button type="button" id="random-quest-btn">
+        
+                        Surprise me!
+    
+                    </button>
+
+    
+                    <div class="random-quest-result" id="random-quest-result">
+        
+                        <p>Your next adventure is just one click away!</p>
+    
+                    </div>
+
+                </div>
+            </section>
+
+
+
+
+    </main>
+    <footer>
+        
+        <div class="information">
+            <div class="project-info">
+    
+                <h2>About Sidequest</h2>
+    
+                <p>Make ordinary days extraordinary.</p>
+    
+                <p>Discover activities, explore your interests, and create meaningful experiences.</p>
+    
+                <p>Created by Sephora Diaz</p>
+
+            </div>
+
+
+            <div class="project-links">
+    
+                <h2>Explore</h2>
+    
+                <p><a href="index.html">Home</a></p>
+    
+                <p><a href="explore.html">Explore Activities</a></p>
+    
+                <p><a href="my-quests.html">My Quests</a></p>
+    
+                <p><a href="attributions.html">Attributions</a></p>
+
+            </div>
+
+
+            <div class="social">
+    
+                <!-- Add social media links here if you decide to use them -->
+
+            </div>
+
+
+            <div class="project-video">
+    
+                <h2>Project Presentation</h2>
+    
+                <p>
+        
+                    <a href="YOUTUBE_VIDEO_URL" target="_blank" rel="noopener noreferrer">
+            
+                        Watch the project video
+        
+                    </a>
+    
+                </p>
+
+            </div>
+
+
+            <div class="copyright">
+    
+                <p>WDD 231 | Web Frontend Development I</p>
+    
+                <p>Sephora Diaz</p>
+    
+                <p>&copy; <span class="currentyear" id="currentyear"></span> Sidequest</p>
+
+    
+                <p id="lastModified">
+        
+                    Last modified:
+    
+                </p>
+
+            </div>
+
+        </div>
+
+
+
+    </footer>
+    
+</body>
+</html>

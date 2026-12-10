@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Sephora Diaz">
+    <meta name="description" content="Explore activities, discover new interests, and find your next experience with Sidequest.">
+    
+    
+    <title>Explore | Sidequest</title>
+
+
+
+    <!--Favicon-->
+    <link rel="icon" href="images/Strail.svg">
+
+
+    <!-- Open Graph metadata -->
+     <meta property="og:title" content="Sidequest | Make Ordinary Days Extraordinary">
+     <meta property="og:description" content="Discover activities, explore your interests, and create meaningful experiences.">
+     <meta property="og:type" content="website">
+     <meta property="og:image" content="images/sidequest-social.jpg">
+
+    <!-- Google Fonts -->
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+     <link href="https://fonts.googleapis.com/css2?family=Coiny&family=Oxygen:wght@300;400;700&display=swap" rel="stylesheet">
+
+    <!--CSS files-->
+    <link rel="stylesheet" href="styles/base.css">
+    <link rel="stylesheet" href="styles/large.css">
+
+    <!--Javascript-->
+    <script src="scripts/main.js" defer></script>
+    <script src="scripts/navigation.js" defer></script>
+
+
+</head>
+<body>
+    <header>
+
+        <div class="branding">
+            <img class="logo" src="images/Strail.svg" alt="" width="60" height="60"> 
+            <span>SideQuest</span>
+        </div>
+
+        <button id="ham-btn" class="hamburger" aria-label="Open navigation menu" aria-expanded="false"></button>
+
+        <nav id="navBar" class="navigation">
+            <ul>
+                <li><a href="index.html" aria-current="page">Home</a></li>
+                <li class="current"><a href="explore.html">Explore</a></li>
+                <li><a href="my-quests.html">My Quests</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+
+    <main>
+
+        <section class="explore-intro">
+    
+            <h1>Explore experiences</h1>
+    
+            <p>
+        
+                Discover something new, try different activities,
+        
+                and make ordinary days extraordinary.
+    
+            </p>
+
+        </section>
+
+
+        <section class="explore-activities">
+    
+            <h2>Find your next quest</h2>
+
+    
+            <div class="activity-filters">
+        
+                <button class="category-filter active" data-category="all">All</button>
+
+                <button class="category-filter" data-category="creativity">Creativity</button>
+
+                <button class="category-filter" data-category="food">Food</button>
+
+                <button class="category-filter" data-category="exploration">Exploration</button>
+
+                <button class="category-filter" data-category="learning">Learning</button>
+    
+            </div>
+
+
+            <div class="participant-filters">
+    
+            <h3>Who are you doing it with?</h3>
+
+
+            <button class="participant-filter active" data-participants="all">
+    
+                Everyone
+
+            </button>
+
+
+            <button class="participant-filter" data-participants="solo">
+    
+                Solo
+
+            </button>
+
+
+            <button class="participant-filter" data-participants="couple">
+    
+                Couple
+
+            </button>
+
+
+            <button class="participant-filter" data-participants="group">
+    
+                Group
+
+            </button>
+    
+        </div>
+
+    
+            <div class="activities-container" id="activities-container">
+        
+                <!-- Activities will be displayed here -->
+    
+            </div>
+
+        </section>
+
+    </main>
+
+    
+    <footer>
+        
+        <div class="information">
+            <div class="project-info">
+    
+                <h2>About Sidequest</h2>
+    
+                <p>Make ordinary days extraordinary.</p>
+    
+                <p>Discover activities, explore your interests, and create meaningful experiences.</p>
+    
+                <p>Created by Sephora Diaz</p>
+
+            </div>
+
+
+            <div class="project-links">
+    
+                <h2>Explore</h2>
+    
+                <p><a href="index.html">Home</a></p>
+    
+                <p><a href="explore.html">Explore Activities</a></p>
+    
+                <p><a href="my-quests.html">My Quests</a></p>
+    
+                <p><a href="attributions.html">Attributions</a></p>
+
+            </div>
+
+
+            <div class="social">
+    
+                <!-- Add social media links here if you decide to use them -->
+
+            </div>
+
+
+            <div class="project-video">
+    
+                <h2>Project Presentation</h2>
+    
+                <p>
+        
+                    <a href="YOUTUBE_VIDEO_URL" target="_blank" rel="noopener noreferrer">
+            
+                        Watch the project video
+        
+                    </a>
+    
+                </p>
+
+            </div>
+
+
+            <div class="copyright">
+    
+                <p>WDD 231 | Web Frontend Development I</p>
+    
+                <p>Sephora Diaz</p>
+    
+                <p>&copy; <span class="currentyear" id="currentyear"></span> Sidequest</p>
+
+    
+                <p id="lastModified">
+        
+                    Last modified:
+    
+                </p>
+
+            </div>
+
+        </div>
+
+
+
+    </footer>
+
+    <script src="scripts/explore.js" type="module"></script>
+    
+</body>
+</html>

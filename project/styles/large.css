@@ -1,0 +1,120 @@
+@media screen and (min-width: 768px) {
+
+    /* HEADER */
+
+    header {
+        flex-wrap: nowrap;
+        padding: 1rem 5%;
+    }
+
+    .hamburger {
+        display: none;
+    }
+
+    .navigation {
+        display: block;
+        width: auto;
+    }
+
+    .navigation ul {
+        flex-direction: row;
+        align-items: center;
+        gap: 1rem;
+        margin: 0;
+    }
+
+    /* HERO */
+
+
+   .hero {
+        max-width: 1400px;
+        margin: 2rem auto;
+    }
+
+    .hero-image img {
+        height: 550px;
+        object-fit: cover;
+    }
+
+    .hero-content {
+        left: auto;
+        right: 6%;
+        bottom: 50%;
+        transform: translateY(50%);
+        width: 42%;
+        padding: 2rem;
+    }
+
+    .hero-content h1 {
+        font-size: 3rem;
+    }
+
+    /*INTEREST FILTER CARDS*/
+
+    .card-filters {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    /*EXPERIENCE CARDSS*/
+
+    .experience-options {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+
+
+}
+
+.experience-option img {
+    height: 200px;
+}
+
+
+.experience-results {
+    grid-template-columns: repeat(3, 1fr);
+}
+
+
+/* FOOTER */
+
+footer {
+    background-color: var(--violet-dark);
+    color: var(--color-pale-green);
+}
+
+.information {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 2rem;
+    padding: 2rem;
+}
+
+footer p,
+footer h2,
+footer h3 {
+    color: var(--color-pale-green);
+}
+
+.information h2,
+.information h3 {
+    color: var(--color-soft-pink);
+}
+
+.project-info,
+.project-links,
+.project-video {
+    padding: 1.5rem;
+}
+
+.project-links a,
+.project-video a {
+    color: var(--color-pale-green);
+}
+
+.project-links a:hover,
+.project-video a:hover {
+    color: var(--pink-soft);
+}
+
+}
